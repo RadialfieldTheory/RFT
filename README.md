@@ -54,8 +54,6 @@ Structure of the Theory
 
 Introduction
 
-Historical Background (Ricci, Christoffel, Levi-Civita, Einstein)
-
 The Radial Field
 
 Minibose oscillations
@@ -131,9 +129,8 @@ See LICENSE
 
 ## 📄 `LICENSE`
 
-```text
 Radial Field Theory (RFT)  
-Copyright (c) 2025 [Your Name]
+Copyright (c) 2025 F.C.A. Mougel
 
 All Rights Reserved.
 
@@ -142,4 +139,5 @@ No part of this repository may be copied, modified, distributed, published, or u
 
 Unauthorized use of this work, including derivative works or commercial exploitation, is strictly prohibited.
 
-For inquiries about permissions, please contact: [your.email@example.com]
+For inquiries about permissions, please contact: rftddtheory@gmail.com
+
